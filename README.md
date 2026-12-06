@@ -1,20 +1,24 @@
-<div align="center">  <img src="assets/ic_mindora_foreground_1796556244773.jpg" alt="MINDORA Logo" width="110" />MINDORA
+<p align="center">
+  <img src="assets/ic_mindora_foreground_1796556244773.jpg" alt="MINDORA Logo" width="104" />
+</p><h1 align="center">MINDORA</h1><h3 align="center">FOCUS YOUR POTENTIAL</h3><p align="center">
+  <b>Your Study. Your Goals. Your Progress.</b>
+</p><p align="center">
+  A modern, offline-first Android study management, exam countdown, focus timer and productivity companion built with Kotlin and Jetpack Compose.
+</p><p align="center">
+  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Price-100%25%20Free-10B981?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Version-1.0.0-2563EB?style=for-the-badge" />
+</p>---
 
-FOCUS YOUR POTENTIAL
-
-Your Study. Your Goals. Your Progress.
-
-A modern, offline-first Android study management, exam countdown, focus timer and productivity companion built with Kotlin and Jetpack Compose.
-
-  <p>
-    <img src="https://img.shields.io/badge/PLATFORM-ANDROID-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-    <img src="https://img.shields.io/badge/PRICE-FREE-10B981?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/VERSION-1.0.0-2563EB?style=for-the-badge" />
-  </p>  <br/>  <img src="assets/img_mindora_hero_1796556245438.jpg" alt="MINDORA Visual Banner" width="760" /><br/><br/>
-
+<p align="center">
+  <img src="assets/img_mindora_hero_1796556245438.jpg" alt="MINDORA Visual Banner" width="760" />
+</p><p align="center">
   <a href="https://github.com/zahidhx/MINDORA-DOWNLOAD/releases/latest">
-    <img src="https://img.shields.io/badge/⬇_DOWNLOAD_LATEST_APK-10B981?style=for-the-badge&logo=android&logoColor=white" />
-  </a>  <p><b>100% Free · Made for Students · Focus on Your Goals</b></p></div>---
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD-LATEST%20APK-10B981?style=for-the-badge" />
+  </a>
+</p><p align="center">
+  <b>100% Free · Made for Students · Focus on Your Goals</b>
+</p>---
 
 ✨ About MINDORA
 
