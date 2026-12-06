@@ -157,7 +157,7 @@ MINDORA is designed with an **offline-first** and privacy-conscious approach. Fo
 MINDORA is free to use. If you enjoy the app and want to support its continued development, you can voluntarily support the developer. Every contribution is appreciated and helps support future improvements.
 
 <div align="center">
-  <a href="https://www.supportkori.com/">
+  <a href="https://www.supportkori.com/zahidhx">
     <img src="https://img.shields.io/badge/❤️_SUPPORT_MINDORA-10B981?style=for-the-badge" />
   </a>
 </div>
