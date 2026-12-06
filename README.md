@@ -113,9 +113,9 @@ Explore the MINDORA experience.
       <br /><sub>Analytics, alarms, revision & notes</sub>
     </td>
     <td align="center" width="33%">
-      <br /><br />
-      <b>✨ And much more</b>
-      <br /><sub>Widgets, themes, backup & restore</sub>
+      <img src="assets/screensot6.jpg" alt="Quick Access and Daily Motivation" width="100%" />
+      <br /><b>✨ Quick Access & Motivation</b>
+      <br /><sub>Shortcuts, daily quotes & priority tasks</sub>
     </td>
   </tr>
 </table>
