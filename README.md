@@ -173,7 +173,7 @@ Developed with ❤️ by **Zahid Hasan**
 <a href="https://github.com/zahidhx">
   <img src="https://img.shields.io/badge/GitHub-zahidhx-181717?style=for-the-badge&logo=github" />
 </a>
-<a href="[https://wa.me/zahid_hx">
+<a href="https://wa.me/zahid_hx">
   <img src="https://img.shields.io/badge/WhatsApp-Contact%20Developer-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
 </a>
 
