@@ -83,9 +83,42 @@
 
 Explore the MINDORA experience.
 
-<div align="center">
-  <i>App screenshots will be added here.</i>
-</div>
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/screensot1.jpg" alt="Smart Dashboard" width="100%" />
+      <br /><b>🎯 Smart Dashboard</b>
+      <br /><sub>Live clock, streak & daily target</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screensot2.jpg" alt="Event Countdowns" width="100%" />
+      <br /><b>⏳ Event Countdowns</b>
+      <br /><sub>Unlimited exams & deadlines</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screensot3.jpg" alt="Focus Timer" width="100%" />
+      <br /><b>🍅 Focus Timer</b>
+      <br /><sub>Pomodoro presets & subjects</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/screensot4.jpg" alt="Study Planner" width="100%" />
+      <br /><b>📅 Study Planner</b>
+      <br /><sub>Daily, weekly & monthly targets</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screensot5.jpg" alt="Tools & Hub" width="100%" />
+      <br /><b>🧰 Tools & Hub</b>
+      <br /><sub>Analytics, alarms, revision & notes</sub>
+    </td>
+    <td align="center" width="33%">
+      <br /><br />
+      <b>✨ And much more</b>
+      <br /><sub>Widgets, themes, backup & restore</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
